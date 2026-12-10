@@ -1,6 +1,6 @@
 # Project B Prototype
 
-An isolated object-oriented prototype of the TypingBubble class from How It Felt. The prototype investigates waiting, interruption, reply state, and animated typing dots.
+An isolated OOP prototype of the LoadingBar class from How It Felt. The prototype investigates acceleration, stalling at 99 percent, and resetting after a failed attempt.
 
 ## Links
 
@@ -11,8 +11,8 @@ An isolated object-oriented prototype of the TypingBubble class from How It Felt
 
 ## Class definition
 
-The TypingBubble class in this repository is identical to the class definition in the main project. Its properties are startFrame, nudges, and done. Its methods manage initialization, message drawing, state changes, animation, and mouse input.
+The LoadingBar class in this repository is identical to the class definition in the main project. Its properties are progress and stalled. Its methods initialize the sequence, control acceleration, display progress, handle the stall, and restart after another click.
 
-The repository is separate from the main gallery so the uncertain interaction can be tested without unrelated exhibits.
+The repository is separate from the main gallery so the loading interaction can be tested without unrelated exhibits.
 
 Project concept and proposal by Aitole Nurakhan for Project B, Dear Future, Creative Coding Lab, NYU Shanghai.
